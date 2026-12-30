@@ -1,0 +1,18 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")"
+ROOT="$PWD"
+CACHE="$ROOT/.build"
+BUNDLE="${MENUMUSE_OUTPUT:-$CACHE/MenuMuse.app}"
+mkdir -p "$CACHE/cache" "$CACHE/AppIcon.iconset" "$BUNDLE/Contents/MacOS" "$BUNDLE/Contents/Resources"
+export CLANG_MODULE_CACHE_PATH="$CACHE/cache"
+export SWIFT_MODULECACHE_PATH="$CACHE/cache"
+xcrun swiftc -swift-version 5 -target arm64-apple-macosx14.0 -module-cache-path "$CACHE/cache" -O -whole-module-optimization Sources/*.swift -o "$CACHE/MenuMuse"
+xcrun swiftc -target arm64-apple-macosx14.0 -module-cache-path "$CACHE/cache" Resources/Icon.swift -o "$CACHE/draw-icon"
+"$CACHE/draw-icon" "$CACHE/AppIcon.iconset" "$BUNDLE/Contents/Resources/AppIcon.icns"
+cp Resources/Info.plist "$BUNDLE/Contents/Info.plist"
+install -m 755 "$CACHE/MenuMuse" "$BUNDLE/Contents/MacOS/MenuMuse"
+plutil -lint "$BUNDLE/Contents/Info.plist"
+codesign --force --sign - --timestamp=none --identifier studio.menumuse.mac "$BUNDLE"
+codesign --verify --strict --verbose=2 "$BUNDLE"
+echo "Built $BUNDLE"
