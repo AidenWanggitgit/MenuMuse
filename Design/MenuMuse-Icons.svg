@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="454" viewBox="0 0 900 454" fill="none">
+  <title>MenuMuse  ·  Menu bar icons</title>
+  <g id="Surface">
+    <rect width="900" height="454" rx="27" fill="#12161E"/>
+    <rect x="32" y="100" width="836" height="90" rx="16" fill="#1D2330"/>
+    <rect x="32" y="200" width="836" height="90" rx="16" fill="#1D2330"/>
+    <path d="M32 327H868" stroke="#353C4A"/>
+  </g>
+  <g id="Labels" font-family="Arial, sans-serif" fill="#F6F8FC">
+    <text x="46" y="61" font-size="29" font-weight="700" letter-spacing="-0.8">MenuMuse</text>
+    <text x="265" y="78" font-size="13" fill="#AFB8CA" text-anchor="middle">FOCUS</text>
+    <text x="436" y="78" font-size="13" fill="#AFB8CA" text-anchor="middle">MOOD</text>
+    <text x="607" y="78" font-size="13" fill="#AFB8CA" text-anchor="middle">POWER</text>
+    <text x="778" y="78" font-size="13" fill="#AFB8CA" text-anchor="middle">APPS</text>
+    <text x="55" y="152" font-size="20" font-weight="500">Outline</text>
+    <text x="55" y="252" font-size="20" font-weight="500">Solid</text>
+    <text x="55" y="392" font-size="20" font-weight="500">Live</text>
+  </g>
+  <g id="Outline" stroke="#F6F8FC" stroke-linecap="round" stroke-linejoin="round">
+    <g id="Outline-Focus" transform="translate(265,145) scale(3.6)">
+      <circle id="Ring" r="5.5" stroke-width="1.4"/>
+      <path id="Hands" d="M0 -2.8V0L2 1.1" stroke-width="1.3"/>
+    </g>
+    <g id="Outline-Mood" transform="translate(436,145) scale(3.6)">
+      <path id="Heart" d="M0 5.5C-1.6 4.3-6.2 1.05-6.2-2.18C-6.2-5.65-2.2-6.94 0-3.98C2.2-6.94 6.2-5.65 6.2-2.18C6.2 1.05 1.6 4.3 0 5.5Z" stroke-width="1.3" stroke="#FFAACD"/>
+    </g>
+    <g id="Outline-Power" transform="translate(607,145) scale(3.6)" stroke="none" fill="#F6F8FC">
+      <rect id="Shell" x="-8.475" y="-4.425" width="14.85" height="8.85" rx="2.425" fill="none" stroke="#F6F8FC" stroke-width="1.15"/>
+      <rect id="Charge" x="-7.05" y="-3" width="12" height="6" rx="1"/>
+      <rect id="Terminal" x="7.8" y="-2" width="1.25" height="4" rx=".625"/>
+    </g>
+    <g id="Outline-Apps" transform="translate(778,145) scale(3.6)" stroke-width="1.25">
+      <rect x="-5.375" y="-5.375" width="3.75" height="3.75" rx="1.025"/>
+      <circle cx="3.5" cy="-3.5" r="2.5" fill="#F6F8FC" stroke="none"/>
+      <rect x="-5.375" y="1.625" width="3.75" height="3.75" rx="1.025"/>
+      <rect x="1.625" y="1.625" width="3.75" height="3.75" rx="1.025"/>
+    </g>
+  </g>
+  <g id="Classic" fill="#F6F8FC">
+    <g id="Solid-Focus" transform="translate(265,245) scale(3.6)">
+      <circle r="5.25" stroke="#F6F8FC" stroke-width="2.1" fill="none"/>
+    </g>
+    <g id="Solid-Mood" transform="translate(436,245) scale(3.95)">
+      <path d="M0 5.5C-1.6 4.3-6.2 1.05-6.2-2.18C-6.2-5.65-2.2-6.94 0-3.98C2.2-6.94 6.2-5.65 6.2-2.18C6.2 1.05 1.6 4.3 0 5.5Z" fill="#FFAACD"/>
+    </g>
+    <g id="Solid-Power" transform="translate(607,245) scale(3.6)">
+      <rect x="-9.05" y="-5" width="16" height="10" rx="3"/>
+      <rect x="7.8" y="-2" width="1.25" height="4" rx=".625"/>
+    </g>
+    <g id="Solid-Apps" transform="translate(778,245) scale(3.6)">
+      <rect x="-6" y="-6" width="5" height="5" rx="1.25"/>
+      <rect x="1" y="-6" width="5" height="5" rx="1.25"/>
+      <rect x="-6" y="1" width="5" height="5" rx="1.25"/>
+      <rect x="1" y="1" width="5" height="5" rx="1.25"/>
+    </g>
+  </g>
+  <g id="States" stroke-linecap="round" stroke-linejoin="round">
+    <g id="Running" transform="translate(265,385) scale(3.6)" stroke="#A5F982" stroke-width="1.4">
+      <circle r="5.5" opacity=".25"/>
+      <path d="M0 -5.5A5.5 5.5 0 1 1 -5.5 0"/>
+      <circle cx="-5.5" cy="0" r="1.425" fill="#A5F982" stroke="none"/>
+    </g>
+    <g id="Paused" transform="translate(436,385) scale(3.6)" stroke="#BADAFF" stroke-width="1.4">
+      <circle r="5.5" opacity=".25"/>
+      <path d="M0 -5.5A5.5 5.5 0 0 1 0 5.5"/>
+      <path d="M-1.5 -1.55V1.55M1.5 -1.55V1.55" stroke-width="1.5"/>
+    </g>
+    <g id="Low" transform="translate(607,385) scale(3.6)" fill="#FF7577">
+      <rect x="-8.475" y="-4.425" width="14.85" height="8.85" rx="2.425" fill="none" stroke="#FF7577" stroke-width="1.15"/>
+      <rect x="-7.05" y="-3" width="1.2" height="6" rx=".55"/>
+      <rect x="7.8" y="-2" width="1.25" height="4" rx=".625"/>
+    </g>
+    <g id="Charging" transform="translate(778,385) scale(3.6)" fill="#66EBAC">
+      <rect x="-8.475" y="-4.425" width="14.85" height="8.85" rx="2.425" fill="none" stroke="#66EBAC" stroke-width="1.15"/>
+      <rect x="-7.05" y="-3" width="8.4" height="6" rx="1"/>
+      <rect x="7.8" y="-2" width="1.25" height="4" rx=".625"/>
+      <path d="M0 -4.3L-4 .35H-1.75L-2.4 4.3L2 -.42H-.5Z" stroke="#12161E" stroke-width="1.2"/>
+      <path d="M0 -4.3L-4 .35H-1.75L-2.4 4.3L2 -.42H-.5Z"/>
+    </g>
+  </g>
+</svg>
